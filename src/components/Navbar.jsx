@@ -3,18 +3,18 @@ import { Link } from "react-router-dom"
 export const NavBar = ()=>{
 return(
     <>
-    <div className="navbar">
-        <div className="logo">
+    <div className="navbar bg-linear-to-r from-purple-600 to-pink-600 p-4 shadow-lg">
+        <div className="logo text-white text-xl font-bold">
          LOGO
         </div>
-        <div className="linkstyle">
-         <Link className="linklist" to="/">
+        <div className="linkstyle flex gap-6">
+         <Link className="linklist text-white hover:text-yellow-200 transition-colors duration-300 font-medium" to="/">
             StateProcess
           </Link>
-          <Link className="linklist" to="/State">
+          <Link className="linklist text-white hover:text-yellow-200 transition-colors duration-300 font-medium" to="/State">
             State
           </Link>
-          <Link className="linklist" to="/Fibanocci">
+          <Link className="linklist text-white hover:text-yellow-200 transition-colors duration-300 font-medium" to="/Fibanocci">
             Fibanocci
           </Link>
         </div>
@@ -22,4 +22,4 @@ return(
     </>
 )
 }
-export default NavBar
+export default NavBar;

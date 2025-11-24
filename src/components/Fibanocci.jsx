@@ -17,11 +17,11 @@ export const Fibanocci = () => {
 
   return (
     <>
-      <div className=" bg-amber-200 p-3 flex flex-col justify-center items-center gap-2">
-        <h2>Fibonacci Series</h2>
-        <p>{series.join(", ")}</p>
+      <div className="bg-linear-to-r from-amber-400 to-orange-500 p-3 flex flex-col justify-center items-center gap-2 rounded-lg shadow-lg border-2 border-white/30">
+        <h2 className="text-xl font-bold text-white drop-shadow-md">Fibonacci Series</h2>
+        <p className="text-white font-semibold bg-black/30 p-2 rounded-lg backdrop-blur-sm">{series.join(", ")}</p>
         <button
-          className="bg-black text-white w-30 flex justify-center items-center"
+          className="bg-linear-to-r from-gray-900 to-black text-white w-30 flex justify-center items-center p-2 rounded-lg hover:from-gray-800 hover:to-black transition-all duration-300 shadow-md font-semibold"
           onClick={generateNext}
         >
           Next
